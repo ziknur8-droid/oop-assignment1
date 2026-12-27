@@ -50,13 +50,15 @@ public class Smartphone {
     }
 
     public void applyDiscount(double percent) {
-        if (percent<0 || percent> 90) {
+        if (percent<0 || percent> 90)
+        {
             throw new IllegalArgumentException("Discount percent must be between 0 and 90");
         }
         this.price=this.price*(1.0 - percent / 100.0);
     }
     public boolean sellOne() {
-        if (stock == 0) {
+        if (stock == 0)
+        {
             return false;
         }
         setStock(stock - 1);
@@ -64,7 +66,9 @@ public class Smartphone {
     }
     public void restock (int amount)
         {
-            if (amount <= 0) {throw new IllegalArgumentException("Restock amount must be positive");}
+            if (amount <= 0) {
+                throw new IllegalArgumentException("Restock amount must be positive");
+            }
         stock += amount;
         available = true;
         }
