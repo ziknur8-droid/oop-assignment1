@@ -1,6 +1,6 @@
 # PhoneShop
 
-Assignment 1, CS 2155 Object-Oriented Programming (Java).
+Assignment 1, IT-2609 Object-Oriented Programming.
 Variant 9: Smartphone and PhoneShop.
 
 ## What the program does
